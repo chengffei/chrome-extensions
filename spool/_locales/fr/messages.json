@@ -1,0 +1,104 @@
+{
+  "extName": {
+    "message": "Spool"
+  },
+  "extDescription": {
+    "message": "Trouve les vidéos d’une page web et les enregistre en fichiers : flux MP4, HLS et DASH, et bilibili dans la meilleure qualité de votre compte. Aucun serveur, aucun pistage."
+  },
+  "actionTitle": {
+    "message": "Spool : vidéos de cette page"
+  },
+  "disclaimer": {
+    "message": "Uniquement pour les vidéos que vous avez le droit d’enregistrer. Les contenus protégés par DRM et YouTube ne sont pas pris en charge. Non affilié à un site."
+  },
+  "emptyPage": {
+    "message": "Ouvrez d’abord une page web contenant une vidéo."
+  },
+  "blockedSite": {
+    "message": "Spool ne télécharge pas depuis YouTube."
+  },
+  "empty": {
+    "message": "Aucune vidéo trouvée pour l’instant. Lancez la vidéo, puis rouvrez Spool."
+  },
+  "loading": {
+    "message": "Lecture…"
+  },
+  "video": {
+    "message": "Vidéo"
+  },
+  "audio": {
+    "message": "Audio"
+  },
+  "quality": {
+    "message": "Qualité"
+  },
+  "drm": {
+    "message": "Protégée par DRM, impossible à enregistrer"
+  },
+  "live": {
+    "message": "Direct, pas encore pris en charge"
+  },
+  "biliSignedOut": {
+    "message": "bilibili : non connecté, jusqu’à 480P. Connectez-vous pour le 1080P."
+  },
+  "biliBasic": {
+    "message": "bilibili : jusqu’à 1080P. Les niveaux supérieurs demandent un abonnement."
+  },
+  "biliVip": {
+    "message": "bilibili : abonné, toutes les qualités que votre compte peut lire."
+  },
+  "download": {
+    "message": "Télécharger"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "retry": {
+    "message": "Réessayer"
+  },
+  "show": {
+    "message": "Afficher"
+  },
+  "queued": {
+    "message": "En attente…"
+  },
+  "downloading": {
+    "message": "Téléchargement"
+  },
+  "saving": {
+    "message": "Enregistrement…"
+  },
+  "saved": {
+    "message": "Enregistré dans Téléchargements"
+  },
+  "errNeedLogin": {
+    "message": "Connectez-vous à bilibili pour enregistrer cette vidéo."
+  },
+  "errRisk": {
+    "message": "bilibili limite les requêtes. Réessayez dans quelques minutes."
+  },
+  "errNoPermission": {
+    "message": "Votre compte ne peut pas lire cette vidéo."
+  },
+  "errNotFound": {
+    "message": "Vidéo introuvable."
+  },
+  "errNoDash": {
+    "message": "Aucun flux enregistrable pour cette vidéo."
+  },
+  "errNetwork": {
+    "message": "Erreur réseau. Réessayez."
+  },
+  "errHttp": {
+    "message": "Le site a refusé le téléchargement."
+  },
+  "errNotMedia": {
+    "message": "Ce n’est pas une vidéo lisible."
+  },
+  "errSave": {
+    "message": "Impossible d’enregistrer le fichier."
+  },
+  "errGeneric": {
+    "message": "Une erreur s’est produite."
+  }
+}

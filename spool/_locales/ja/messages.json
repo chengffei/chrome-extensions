@@ -1,0 +1,104 @@
+{
+  "extName": {
+    "message": "Spool"
+  },
+  "extDescription": {
+    "message": "Web ページの動画を見つけてファイルとして保存します。MP4、HLS、DASH ストリームに対応し、bilibili はアカウントで再生できる最高画質で保存。サーバーを経由せず、データも収集しません。"
+  },
+  "actionTitle": {
+    "message": "Spool：このページの動画"
+  },
+  "disclaimer": {
+    "message": "保存する権利のある動画にのみ使用してください。DRM で保護されたコンテンツと YouTube には対応していません。いずれのサイトとも無関係です。"
+  },
+  "emptyPage": {
+    "message": "まず動画のある Web ページを開いてください。"
+  },
+  "blockedSite": {
+    "message": "Spool は YouTube からはダウンロードしません。"
+  },
+  "empty": {
+    "message": "まだ動画が見つかりません。動画を再生してから Spool をもう一度開いてください。"
+  },
+  "loading": {
+    "message": "読み込み中…"
+  },
+  "video": {
+    "message": "映像"
+  },
+  "audio": {
+    "message": "音声"
+  },
+  "quality": {
+    "message": "画質"
+  },
+  "drm": {
+    "message": "DRM で保護されているため保存できません"
+  },
+  "live": {
+    "message": "ライブ配信には未対応です"
+  },
+  "biliSignedOut": {
+    "message": "bilibili：未ログインのため最大 480P。ログインすると 1080P まで。"
+  },
+  "biliBasic": {
+    "message": "bilibili：最大 1080P。それ以上は大会員が必要です。"
+  },
+  "biliVip": {
+    "message": "bilibili：大会員。アカウントで再生できるすべての画質。"
+  },
+  "download": {
+    "message": "ダウンロード"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "retry": {
+    "message": "再試行"
+  },
+  "show": {
+    "message": "表示"
+  },
+  "queued": {
+    "message": "待機中…"
+  },
+  "downloading": {
+    "message": "ダウンロード中"
+  },
+  "saving": {
+    "message": "保存中…"
+  },
+  "saved": {
+    "message": "ダウンロードフォルダに保存しました"
+  },
+  "errNeedLogin": {
+    "message": "この動画を保存するには bilibili にログインしてください。"
+  },
+  "errRisk": {
+    "message": "bilibili がリクエストを制限しています。数分後にもう一度お試しください。"
+  },
+  "errNoPermission": {
+    "message": "このアカウントではこの動画を再生できません。"
+  },
+  "errNotFound": {
+    "message": "動画が見つかりません。"
+  },
+  "errNoDash": {
+    "message": "この動画には保存できるストリームがありません。"
+  },
+  "errNetwork": {
+    "message": "ネットワークエラーです。もう一度お試しください。"
+  },
+  "errHttp": {
+    "message": "サイトがダウンロードを拒否しました。"
+  },
+  "errNotMedia": {
+    "message": "再生できる動画ではありません。"
+  },
+  "errSave": {
+    "message": "ファイルを保存できませんでした。"
+  },
+  "errGeneric": {
+    "message": "問題が発生しました。"
+  }
+}

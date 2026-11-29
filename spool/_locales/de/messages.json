@@ -1,0 +1,104 @@
+{
+  "extName": {
+    "message": "Spool"
+  },
+  "extDescription": {
+    "message": "Findet die Videos auf einer Webseite und speichert sie als Dateien: MP4-, HLS- und DASH-Streams, dazu bilibili in der besten Qualität deines Kontos. Keine Server, kein Tracking."
+  },
+  "actionTitle": {
+    "message": "Spool: Videos auf dieser Seite"
+  },
+  "disclaimer": {
+    "message": "Nur für Videos, die du speichern darfst. DRM-geschützte Inhalte und YouTube werden nicht unterstützt. Mit keiner Website verbunden."
+  },
+  "emptyPage": {
+    "message": "Öffne zuerst eine Webseite mit einem Video."
+  },
+  "blockedSite": {
+    "message": "Spool lädt nicht von YouTube."
+  },
+  "empty": {
+    "message": "Noch keine Videos gefunden. Spiel das Video ab und öffne Spool erneut."
+  },
+  "loading": {
+    "message": "Wird gelesen …"
+  },
+  "video": {
+    "message": "Video"
+  },
+  "audio": {
+    "message": "Audio"
+  },
+  "quality": {
+    "message": "Qualität"
+  },
+  "drm": {
+    "message": "DRM-geschützt, kann nicht gespeichert werden"
+  },
+  "live": {
+    "message": "Livestream, noch nicht unterstützt"
+  },
+  "biliSignedOut": {
+    "message": "bilibili: nicht angemeldet, bis 480P. Melde dich für 1080P an."
+  },
+  "biliBasic": {
+    "message": "bilibili: bis 1080P. Höhere Stufen erfordern eine Mitgliedschaft."
+  },
+  "biliVip": {
+    "message": "bilibili: Mitgliedschaft, jede Qualität, die dein Konto abspielen kann."
+  },
+  "download": {
+    "message": "Laden"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "retry": {
+    "message": "Erneut versuchen"
+  },
+  "show": {
+    "message": "Zeigen"
+  },
+  "queued": {
+    "message": "Wartet …"
+  },
+  "downloading": {
+    "message": "Wird geladen"
+  },
+  "saving": {
+    "message": "Wird gesichert …"
+  },
+  "saved": {
+    "message": "In „Downloads“ gesichert"
+  },
+  "errNeedLogin": {
+    "message": "Melde dich bei bilibili an, um dieses Video zu speichern."
+  },
+  "errRisk": {
+    "message": "bilibili begrenzt die Anfragen. Versuch es in ein paar Minuten erneut."
+  },
+  "errNoPermission": {
+    "message": "Dein Konto kann dieses Video nicht abspielen."
+  },
+  "errNotFound": {
+    "message": "Video nicht gefunden."
+  },
+  "errNoDash": {
+    "message": "Für dieses Video gibt es keine speicherbaren Streams."
+  },
+  "errNetwork": {
+    "message": "Netzwerkfehler. Versuch es erneut."
+  },
+  "errHttp": {
+    "message": "Die Website hat den Download abgelehnt."
+  },
+  "errNotMedia": {
+    "message": "Kein abspielbares Video."
+  },
+  "errSave": {
+    "message": "Die Datei konnte nicht gesichert werden."
+  },
+  "errGeneric": {
+    "message": "Etwas ist schiefgelaufen."
+  }
+}

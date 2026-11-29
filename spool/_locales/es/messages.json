@@ -1,0 +1,104 @@
+{
+  "extName": {
+    "message": "Spool"
+  },
+  "extDescription": {
+    "message": "Encuentra los vídeos de una página web y los guarda como archivos: secuencias MP4, HLS y DASH, y bilibili en la mejor calidad de tu cuenta. Sin servidores ni rastreo."
+  },
+  "actionTitle": {
+    "message": "Spool: vídeos de esta página"
+  },
+  "disclaimer": {
+    "message": "Solo para vídeos que tengas derecho a guardar. No admite contenido con DRM ni YouTube. Sin relación con ningún sitio."
+  },
+  "emptyPage": {
+    "message": "Abre primero una página web con un vídeo."
+  },
+  "blockedSite": {
+    "message": "Spool no descarga de YouTube."
+  },
+  "empty": {
+    "message": "Aún no se han encontrado vídeos. Reproduce el vídeo y vuelve a abrir Spool."
+  },
+  "loading": {
+    "message": "Leyendo…"
+  },
+  "video": {
+    "message": "Vídeo"
+  },
+  "audio": {
+    "message": "Audio"
+  },
+  "quality": {
+    "message": "Calidad"
+  },
+  "drm": {
+    "message": "Protegido con DRM, no se puede guardar"
+  },
+  "live": {
+    "message": "Directo, aún no compatible"
+  },
+  "biliSignedOut": {
+    "message": "bilibili: sin sesión, hasta 480P. Inicia sesión para 1080P."
+  },
+  "biliBasic": {
+    "message": "bilibili: hasta 1080P. Las calidades superiores requieren suscripción."
+  },
+  "biliVip": {
+    "message": "bilibili: suscriptor, todas las calidades que tu cuenta puede reproducir."
+  },
+  "download": {
+    "message": "Descargar"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "retry": {
+    "message": "Reintentar"
+  },
+  "show": {
+    "message": "Mostrar"
+  },
+  "queued": {
+    "message": "En espera…"
+  },
+  "downloading": {
+    "message": "Descargando"
+  },
+  "saving": {
+    "message": "Guardando…"
+  },
+  "saved": {
+    "message": "Guardado en Descargas"
+  },
+  "errNeedLogin": {
+    "message": "Inicia sesión en bilibili para guardar este vídeo."
+  },
+  "errRisk": {
+    "message": "bilibili está limitando las solicitudes. Inténtalo de nuevo en unos minutos."
+  },
+  "errNoPermission": {
+    "message": "Tu cuenta no puede reproducir este vídeo."
+  },
+  "errNotFound": {
+    "message": "Vídeo no encontrado."
+  },
+  "errNoDash": {
+    "message": "Este vídeo no tiene secuencias que se puedan guardar."
+  },
+  "errNetwork": {
+    "message": "Error de red. Inténtalo de nuevo."
+  },
+  "errHttp": {
+    "message": "El sitio rechazó la descarga."
+  },
+  "errNotMedia": {
+    "message": "No es un vídeo reproducible."
+  },
+  "errSave": {
+    "message": "No se pudo guardar el archivo."
+  },
+  "errGeneric": {
+    "message": "Algo ha fallado."
+  }
+}

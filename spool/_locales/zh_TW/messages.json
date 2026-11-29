@@ -1,0 +1,104 @@
+{
+  "extName": {
+    "message": "Spool 捲軸"
+  },
+  "extDescription": {
+    "message": "找出網頁裡的影片並存成檔案：支援 MP4、HLS、DASH 串流，bilibili 依帳號最高畫質下載。不經伺服器，不收集資料。"
+  },
+  "actionTitle": {
+    "message": "Spool：本頁影片"
+  },
+  "disclaimer": {
+    "message": "僅限你有權儲存的影片。不支援 DRM 保護內容與 YouTube。與任何網站官方無關。"
+  },
+  "emptyPage": {
+    "message": "請先打開有影片的網頁。"
+  },
+  "blockedSite": {
+    "message": "Spool 不下載 YouTube 影片。"
+  },
+  "empty": {
+    "message": "還沒找到影片。先播放影片，再打開 Spool。"
+  },
+  "loading": {
+    "message": "讀取中…"
+  },
+  "video": {
+    "message": "影片"
+  },
+  "audio": {
+    "message": "音訊"
+  },
+  "quality": {
+    "message": "畫質"
+  },
+  "drm": {
+    "message": "受 DRM 保護，無法儲存"
+  },
+  "live": {
+    "message": "直播串流，暫不支援"
+  },
+  "biliSignedOut": {
+    "message": "bilibili：未登入，最高 480P，登入後可到 1080P。"
+  },
+  "biliBasic": {
+    "message": "bilibili：最高 1080P，更高畫質需要大會員。"
+  },
+  "biliVip": {
+    "message": "bilibili：大會員，可下載帳號能播放的所有畫質。"
+  },
+  "download": {
+    "message": "下載"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "retry": {
+    "message": "重試"
+  },
+  "show": {
+    "message": "顯示"
+  },
+  "queued": {
+    "message": "等待中…"
+  },
+  "downloading": {
+    "message": "下載中"
+  },
+  "saving": {
+    "message": "儲存中…"
+  },
+  "saved": {
+    "message": "已存到「下載項目」"
+  },
+  "errNeedLogin": {
+    "message": "需要登入 bilibili 才能儲存這部影片。"
+  },
+  "errRisk": {
+    "message": "bilibili 正在限制請求頻率，請幾分鐘後再試。"
+  },
+  "errNoPermission": {
+    "message": "你的帳號無權播放這部影片。"
+  },
+  "errNotFound": {
+    "message": "找不到影片。"
+  },
+  "errNoDash": {
+    "message": "這部影片沒有可儲存的串流。"
+  },
+  "errNetwork": {
+    "message": "網路錯誤，請重試。"
+  },
+  "errHttp": {
+    "message": "網站拒絕了下載。"
+  },
+  "errNotMedia": {
+    "message": "不是可播放的影片。"
+  },
+  "errSave": {
+    "message": "無法儲存檔案。"
+  },
+  "errGeneric": {
+    "message": "發生錯誤。"
+  }
+}
